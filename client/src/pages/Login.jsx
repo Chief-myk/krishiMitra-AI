@@ -6,7 +6,7 @@ import {
 import axios from 'axios';
 import { AuthContextData } from '../context/AuthContext';
 import { UserContextData } from '../context/UserContext';
-import { auth, provider } from '../utils/Firebase';
+import { auth, provider } from '../utils/firebase';
 import { signInWithPopup } from 'firebase/auth';
 import { useNavigate } from 'react-router-dom';
 
