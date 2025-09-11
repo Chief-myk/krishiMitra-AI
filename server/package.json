@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "description": "Backend API for my project",
   "main": "index.js",
-  "type": "commonjs", 
+  "type": "commonjs",
   "scripts": {
-    "dev": "nodemon index.js",         
-    "start": "node index.js",          
-    "lint": "eslint .",               
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "lint": "eslint .",
     "test": "echo \"No tests yet\" && exit 0"
   },
   "dependencies": {
-    "bcrypt": "^6.0.0",                
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.2",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "dotenv": "^17.2.2",
@@ -22,10 +23,10 @@
     "validator": "^13.15.15"
   },
   "devDependencies": {
-    "nodemon": "^3.1.10"             
+    "nodemon": "^3.1.10"
   },
   "engines": {
-    "node": ">=18.0.0"                
+    "node": ">=18.0.0"
   },
   "keywords": [],
   "author": "Mayank Mittal",
